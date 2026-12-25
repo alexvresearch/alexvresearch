@@ -1,5 +1,5 @@
-### Systems, ML kernels, and verified libraries
-I work on low-level performance and machine learning runtimes, and build small runnable libraries and lessons while exploring new languages.
+### Systems, ML kernels, Libraries
+I work on low level performance and machine learning runtimes, and build runnable libraries and lessons while exploring new languages.
 
 **Recent focus**
 - Inference kernels, quantization, and deterministic execution across CPU and GPU backends (recent contributions and open PRs in [ONNX Runtime](https://github.com/microsoft/onnxruntime), [XNNPACK](https://github.com/google/XNNPACK), and [Garnet](https://github.com/microsoft/garnet)).
